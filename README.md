@@ -1,2 +1,27 @@
-# problem-solving
-Solutions and notes for coding test problems from Baekjoon, Programmers, and LeetCode
+<!--
+=============================================================================
+파일명: README.md
+경로: README.md
+목적: Ksolve의 목적과 현재 개발 상태를 안내함
+작성자: AI전략팀
+작성일: 2026-12-20
+수정일: 2026-12-20
+=============================================================================
+-->
+
+# Ksolve · problem-solving
+
+## Agent
+
+- Owner = Ksolve · 사회문제 진단·해결 시뮬레이터
+- I/O = 지역 문제·공공데이터·공개 문헌 → 취약도 진단 → 원인 트리 → 대안 평가표 → 실행안 패키지
+- Stack = TypeScript/React 지도·트리·비교 화면 · Rust/Axum 문제·대안·평가 상태 API · Python 지표 집계·우선순위 산출
+- State = 계획·기본 구조 단계 · 앱·시뮬레이터·실제 데이터 연동 미구현
+- Start = 실행 명령 없음
+- Verify = 공통 개발 환경에서 `kproject show Ksolve`로 등록 정보만 확인함
+
+## Human
+
+행정동별로 어느 곳에 지원이 부족한지 찾고 대안별 예산·효과·형평성을 비교하는 제품임
+
+[규칙](AGENTS.md) · [목표](GOAL.md) · [스킬](SKILLS.md) · [로고 원본](assets/brand/ksolve.svg)

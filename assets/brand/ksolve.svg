@@ -1,0 +1,17 @@
+<!--
+=============================================================================
+파일명: ksolve.svg
+경로: assets/brand/ksolve.svg
+목적: 갈림길과 선택한 방향으로 Ksolve의 대안 비교를 나타냄
+작성자: AI전략팀
+작성일: 2026-12-20
+수정일: 2026-12-20
+=============================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
+  <title id="title">Ksolve</title>
+  <rect width="64" height="64" rx="14" fill="#293679"/>
+  <path fill="#fff" d="M12 14h15v7h-3l11 11-5 5-11-11v3h-7Z"/>
+  <path fill="#ffcf51" d="M34 11h19v19h-7v-7L36 33v13h-8V30l12-12h-6Z"/>
+  <circle cx="32" cy="47" r="7" fill="#ffcf51"/>
+</svg>
