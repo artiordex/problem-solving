@@ -1,0 +1,38 @@
+{
+  "response": {
+    "body": {
+      "totalCount": 3,
+      "items": {
+        "item": [
+          {
+            "region_name": "예시시 다온구",
+            "administrative_dong": "해솔동",
+            "area_label": "동쪽 생활권",
+            "resident_count": 400,
+            "unserved_count": 120,
+            "reference_date": "20260825",
+            "person_unit": "명"
+          },
+          {
+            "region_name": "예시시 다온구",
+            "administrative_dong": "해솔동",
+            "area_label": "서쪽 생활권",
+            "resident_count": 350,
+            "unserved_count": 0,
+            "reference_date": "2026-08-25",
+            "person_unit": "명"
+          },
+          {
+            "region_name": "예시시 다온구",
+            "administrative_dong": "해솔동",
+            "area_label": "남쪽 생활권",
+            "resident_count": 0,
+            "unserved_count": 0,
+            "reference_date": "2026-08-25",
+            "person_unit": "명"
+          }
+        ]
+      }
+    }
+  }
+}

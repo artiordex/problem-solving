@@ -1,0 +1,171 @@
+{
+  "type": "FeatureCollection",
+  "ksolve": {
+    "mode": "synthetic",
+    "region": "해온시 다온구",
+    "dong": "해솔동",
+    "date": "2026-07-01",
+    "boundary": "해솔동 가상 생활권 경계판 v1 (2026-07-01)",
+    "denominator": "4개 상호 배타 생활권의 주민 수, 구역 간 중복 제거, 단위 명",
+    "sourceId": "data_baseline",
+    "locator": "fixtures/demo.json#sources.data_baseline"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "coast",
+        "name": "해안 생활권"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.014,
+              37.51
+            ],
+            [
+              127.017,
+              37.498
+            ],
+            [
+              127.024,
+              37.495
+            ],
+            [
+              127.03,
+              37.489
+            ],
+            [
+              127.042,
+              37.487
+            ],
+            [
+              127.046,
+              37.509
+            ],
+            [
+              127.014,
+              37.51
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "foothill",
+        "name": "산록 생활권"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.014,
+              37.51
+            ],
+            [
+              127.026,
+              37.528
+            ],
+            [
+              127.04,
+              37.532
+            ],
+            [
+              127.046,
+              37.509
+            ],
+            [
+              127.014,
+              37.51
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "market",
+        "name": "시장 생활권"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.042,
+              37.487
+            ],
+            [
+              127.06,
+              37.49
+            ],
+            [
+              127.064,
+              37.5
+            ],
+            [
+              127.068,
+              37.513
+            ],
+            [
+              127.046,
+              37.509
+            ],
+            [
+              127.042,
+              37.487
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "hill",
+        "name": "구릉 생활권"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.068,
+              37.513
+            ],
+            [
+              127.072,
+              37.523
+            ],
+            [
+              127.063,
+              37.533
+            ],
+            [
+              127.056,
+              37.537
+            ],
+            [
+              127.04,
+              37.532
+            ],
+            [
+              127.046,
+              37.509
+            ],
+            [
+              127.068,
+              37.513
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

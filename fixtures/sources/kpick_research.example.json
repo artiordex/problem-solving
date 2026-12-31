@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "provider": "arxiv",
+      "title": "[합성 예시] 공공시설 접근성 비교 방법",
+      "url": "https://example.org/kpick-synthetic/accessibility-study",
+      "arxiv_id": "2601.99001",
+      "version": "v2",
+      "published_date": "2026-01-03"
+    },
+    {
+      "provider": "crossref",
+      "title": "[합성 예시] 지역별 쉼터 운영 자료의 한계",
+      "url": "https://example.org/kpick-synthetic/shelter-study",
+      "doi": "10.5555/synthetic.shelter.2025",
+      "published_date": "2025"
+    },
+    {
+      "provider": "kipris_plus",
+      "title": "[합성 예시] 이동형 공공시설 안내 장치",
+      "url": "https://example.org/kpick-synthetic/mobile-facility-patent",
+      "jurisdiction": "KR",
+      "application_number": "10-2025-0000123",
+      "document_number": "10-2026-0000456",
+      "kind_code": "A",
+      "published_date": "2026-04-02"
+    }
+  ]
+}

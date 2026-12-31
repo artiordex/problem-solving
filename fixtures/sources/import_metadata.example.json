@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "aggregate": {
+    "recordsPath": "response.body.items.item",
+    "totalCountPath": "response.body.totalCount",
+    "complete": true,
+    "scope": {
+      "region": "예시시 다온구",
+      "dong": "해솔동",
+      "date": "2026-08-25",
+      "boundary": "2026-08-25 기준 해솔동 행정구역",
+      "denominator": "구역 안 주민 수",
+      "unit": "명"
+    },
+    "fields": {
+      "region": "region_name",
+      "dong": "administrative_dong",
+      "zone": "area_label",
+      "total": "resident_count",
+      "unserved": "unserved_count",
+      "date": "reference_date",
+      "unit": "person_unit"
+    },
+    "source": {
+      "name": "합성 공공 집계 응답 예시",
+      "locator": "https://example.org/ksolve-synthetic/aggregate",
+      "date": "2026-08-25",
+      "finding": "합성 검증용 구역별 주민 수와 미지원 인원 예시입니다.",
+      "caveat": "실제 공공데이터 응답 계약이나 지역 통계가 아닙니다."
+    }
+  },
+  "researchSummaries": [
+    {
+      "recordIndex": 0,
+      "provider": "arxiv",
+      "identifier": "2601.99001v2",
+      "date": "2026-01-03",
+      "finding": "합성 요약: 시설 위치와 도보 이동 시간을 함께 비교하는 절차를 제안합니다.",
+      "caveat": "합성 문헌이며 실제 연구 결과로 사용할 수 없습니다."
+    },
+    {
+      "recordIndex": 1,
+      "provider": "crossref",
+      "identifier": "10.5555/synthetic.shelter.2025",
+      "date": "",
+      "finding": "합성 요약: 운영 시간 자료만으로는 실제 접근 가능 인원을 확정하기 어렵습니다.",
+      "caveat": "발행일은 연도까지만 알려져 있어 정확한 날짜를 확인해야 합니다."
+    },
+    {
+      "recordIndex": 2,
+      "provider": "kipris_plus",
+      "identifier": "kr|10-2026-0000456|a|10-2025-0000123",
+      "date": "2026-04-02",
+      "finding": "합성 요약: 이동형 안내 장치 아이디어를 특허 메타데이터에서 확인합니다.",
+      "caveat": "특허 서지정보만으로 현장 적용성과 효과를 판단할 수 없습니다."
+    }
+  ],
+  "cases": [
+    {
+      "name": "합성 이동 안내 시범 사례",
+      "locator": "https://example.org/ksolve-synthetic/mobile-case",
+      "date": "2026-06-30",
+      "finding": "합성 사례 요약: 시범 운영 전후의 안내 도달 수를 비교합니다.",
+      "caveat": "검증용 가상 사례이며 실제 기관 사업을 설명하지 않습니다."
+    }
+  ]
+}
