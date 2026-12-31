@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+# Ksolve 로컬 작업 및 검증 산출물
+/.ksolve/
+/.ksolve-preview/
+/.ksolve-verify/
+/web/node_modules/
+/web/dist/
+/web/dist-preview/
+/web/dist-verify/
+/web/.stage-*/
+.ruff_cache/
+/web/test-results/
+/web/playwright-report/
+/server/target/
+__pycache__/
+*.py[co]
+*.sqlite*
+*.key
